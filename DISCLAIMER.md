@@ -1,0 +1,7 @@
+**DISCLAIMER.md** (short)
+
+```markdown
+This repository contains intentionally vulnerable code for educational use **only**.
+Run it locally in Docker. Do **not** use techniques learned here on real targets.
+You are solely responsible for your actions.
+```
